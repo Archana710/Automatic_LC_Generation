@@ -1,0 +1,303 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>LEAVING CERTIFICATE</title>
+            <style>
+                body {
+                    font-family: "Times New Roman", Times, serif;
+                    margin: 0;
+                    padding: 30px;
+                    background-color: #ffffff;
+                    position: relative;
+                    min-height: 297mm;
+                    border: 2px solid #000000;
+                }
+                
+                .certificate-header {
+                    text-align: center;
+                    margin-bottom: 25px;
+                    padding-bottom: 15px;
+                    border-bottom: 3px double #000000;
+                }
+                
+                .govt-header {
+                    font-size: 16px;
+                    font-weight: bold;
+                    margin-bottom: 8px;
+                }
+                
+                .board-name {
+                    font-size: 18px;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                }
+                
+                .certificate-title {
+                    font-size: 26px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin: 15px 0;
+                }
+                
+                .serial-section {
+                    display: flex;
+                    justify-content: space-between;
+                    margin: 20px 0;
+                    font-size: 14px;
+                    font-weight: bold;
+                }
+                
+                .official-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 25px 0;
+                    font-size: 14px;
+                }
+                
+                .official-table th, .official-table td {
+                    border: 1px solid #000000;
+                    padding: 12px 8px;
+                    vertical-align: top;
+                }
+                
+                .official-table th {
+                    background-color: #f0f0f0;
+                    font-weight: bold;
+                    text-align: left;
+                    width: 35%;
+                }
+                
+                .official-table td {
+                    width: 65%;
+                }
+                
+                .signature-section {
+                    margin-top: 50px;
+                    display: flex;
+                    justify-content: space-between;
+                }
+                
+                .signature-block {
+                    text-align: center;
+                    width: 40%;
+                }
+                
+                .signature-line {
+                    border-top: 1px solid #000000;
+                    padding-top: 8px;
+                    margin-top: 70px;
+                    font-weight: bold;
+                }
+                
+                .stamp-area {
+                    position: absolute;
+                    bottom: 120px;
+                    right: 50px;
+                    width: 100px;
+                    height: 100px;
+                    border: 2px solid #000000;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 12px;
+                    font-weight: bold;
+                }
+                
+                .footer-info {
+                    margin-top: 40px;
+                    text-align: center;
+                    font-size: 12px;
+                    border-top: 1px solid #000000;
+                    padding-top: 10px;
+                }
+                
+                .section-divider {
+                    border-top: 1px solid #000000;
+                    margin: 20px 0;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <div class="certificate-header">
+                <div class="govt-header">GOVERNMENT OF MAHARASHTRA</div>
+                <div class="board-name">MAHARASHTRA STATE BOARD OF SECONDARY AND HIGHER SECONDARY EDUCATION</div>
+                <div class="certificate-title">LEAVING CERTIFICATE</div>
+            </div>
+            
+            <div class="serial-section">
+                <div>SERIAL NO: 32BECB</div>
+                <div>GENERAL REGISTER NO: GR004</div>
+                <div>ISSUE DATE: 29/01/2026</div>
+            </div>
+            
+            <table class="official-table">
+                <tr>
+                    <th>NAME OF STUDENT:</th>
+                    <td><strong>Arjun Patel</strong></td>
+                </tr>
+                <tr>
+                    <th>FATHER'S NAME:</th>
+                    <td><strong>Rajesh Patel</strong></td>
+                </tr>
+                <tr>
+                    <th>MOTHER'S NAME:</th>
+                    <td><strong>Shreya Patel</strong></td>
+                </tr>
+                <tr>
+                    <th>NATIONALITY:</th>
+                    <td>Indian</td>
+                </tr>
+                <tr>
+                    <th>RELIGION:</th>
+                    <td>Hindu</td>
+                </tr>
+                <tr>
+                    <th>CASTE:</th>
+                    <td>OBC</td>
+                </tr>
+                <tr>
+                    <th>SUB-CASTE:</th>
+                    <td>Patel</td>
+                </tr>
+                <tr>
+                    <th>MOTHER TONGUE:</th>
+                    <td>Gujarati</td>
+                </tr>
+                <tr>
+                    <th>DATE OF BIRTH:</th>
+                    <td>2005-03-15 (Fifteenth day of March, 2005)</td>
+                </tr>
+                <tr>
+                    <th>PLACE OF BIRTH:</th>
+                    <td>Ahmedabad</td>
+                </tr>
+                <tr>
+                    <th>DATE OF ADMISSION:</th>
+                    <td>2016-06-10</td>
+                </tr>
+                <tr>
+                    <th>DATE OF LEAVING:</th>
+                    <td>2023-05-25</td>
+                </tr>
+                <tr>
+                    <th>LAST CLASS STUDIED:</th>
+                    <td>12th Grade</td>
+                </tr>
+                <tr>
+                    <th>MEDIUM OF INSTRUCTION:</th>
+                    <td>Gujarati</td>
+                </tr>
+                <tr>
+                    <th>RESULT:</th>
+                    <td>Pass</td>
+                </tr>
+                <tr>
+                    <th>CONDUCT:</th>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>REASON FOR LEAVING:</th>
+                    <td>Completed Course</td>
+                </tr>
+            </table>
+            
+            <div class="section-divider"></div>
+            
+            <table class="official-table">
+                <tr>
+                    <th>SCHOOL DETAILS:</th>
+                    <td>Green Valley School</td>
+                </tr>
+                <tr>
+                    <th>SCHOOL ADDRESS:</th>
+                    <td>Green Valley School, Ahmedabad, Gujarat</td>
+                </tr>
+                <tr>
+                    <th>U-DISE NO:</th>
+                    <td>DISE004</td>
+                </tr>
+            </table>
+            
+            <div class="signature-section">
+                <div class="signature-block">
+                    <div class="signature-line">PRINCIPAL</div>
+                </div>
+                <div class="signature-block">
+                    <div class="stamp-area">OFFICIAL STAMP</div>
+                </div>
+            </div>
+            
+            <div class="footer-info">
+                SERIAL NO: LC-2026-32BECB | GENERAL REGISTER NO: GR004 | Issue Date: 29/01/2026
+            </div>
+        </body>
+        </html>

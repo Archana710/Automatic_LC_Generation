@@ -1,0 +1,3 @@
+student_id,name,father_name,mother_name,address,caste,dob,admission_date,leaving_date,reason_for_leaving,last_class,last_school
+STU001,John Doe,Robert Doe,Mary Doe,123 Main St,General,2005-05-15,2015-06-01,2023-05-30,Completed Course,12th Grade,City High School
+STU002,Jane Smith,Michael Smith,Lisa Smith,456 Oak Ave,OBC,2006-02-20,2016-08-15,2023-05-30,Family Relocation,11th Grade,City High School

@@ -1,0 +1,303 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>शाळा सोडण्याचा दाखला</title>
+            <style>
+                body {
+                    font-family: "Times New Roman", Times, serif;
+                    margin: 0;
+                    padding: 30px;
+                    background-color: #ffffff;
+                    position: relative;
+                    min-height: 297mm;
+                    border: 2px solid #000000;
+                }
+                
+                .certificate-header {
+                    text-align: center;
+                    margin-bottom: 25px;
+                    padding-bottom: 15px;
+                    border-bottom: 3px double #000000;
+                }
+                
+                .govt-header {
+                    font-size: 16px;
+                    font-weight: bold;
+                    margin-bottom: 8px;
+                }
+                
+                .board-name {
+                    font-size: 18px;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                }
+                
+                .certificate-title {
+                    font-size: 26px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin: 15px 0;
+                }
+                
+                .serial-section {
+                    display: flex;
+                    justify-content: space-between;
+                    margin: 20px 0;
+                    font-size: 14px;
+                    font-weight: bold;
+                }
+                
+                .official-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 25px 0;
+                    font-size: 14px;
+                }
+                
+                .official-table th, .official-table td {
+                    border: 1px solid #000000;
+                    padding: 12px 8px;
+                    vertical-align: top;
+                }
+                
+                .official-table th {
+                    background-color: #f0f0f0;
+                    font-weight: bold;
+                    text-align: left;
+                    width: 35%;
+                }
+                
+                .official-table td {
+                    width: 65%;
+                }
+                
+                .signature-section {
+                    margin-top: 50px;
+                    display: flex;
+                    justify-content: space-between;
+                }
+                
+                .signature-block {
+                    text-align: center;
+                    width: 40%;
+                }
+                
+                .signature-line {
+                    border-top: 1px solid #000000;
+                    padding-top: 8px;
+                    margin-top: 70px;
+                    font-weight: bold;
+                }
+                
+                .stamp-area {
+                    position: absolute;
+                    bottom: 120px;
+                    right: 50px;
+                    width: 100px;
+                    height: 100px;
+                    border: 2px solid #000000;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 12px;
+                    font-weight: bold;
+                }
+                
+                .footer-info {
+                    margin-top: 40px;
+                    text-align: center;
+                    font-size: 12px;
+                    border-top: 1px solid #000000;
+                    padding-top: 10px;
+                }
+                
+                .section-divider {
+                    border-top: 1px solid #000000;
+                    margin: 20px 0;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <div class="certificate-header">
+                <div class="govt-header">महाराष्ट्र शासन</div>
+                <div class="board-name">महाराष्ट्र राज्य माध्यमिक व उच्च माध्यमिक शिक्षा मंडळ</div>
+                <div class="certificate-title">शाळा सोडण्याचा दाखला</div>
+            </div>
+            
+            <div class="serial-section">
+                <div>क्रमांक: 18DBAE</div>
+                <div>सामान्य नोंदणी क्रमांक: GR001</div>
+                <div>देण्याचा दिनांक: 29/01/2026</div>
+            </div>
+            
+            <table class="official-table">
+                <tr>
+                    <th>विद्यार्थ्याचे नाव:</th>
+                    <td><strong>जॉन डो</strong></td>
+                </tr>
+                <tr>
+                    <th>वडिलांचे नाव:</th>
+                    <td><strong>रॉबर्ट डो</strong></td>
+                </tr>
+                <tr>
+                    <th>आईचे नाव:</th>
+                    <td><strong>मेरी डो</strong></td>
+                </tr>
+                <tr>
+                    <th>राष्ट्रीयता:</th>
+                    <td>American</td>
+                </tr>
+                <tr>
+                    <th>धर्म:</th>
+                    <td>Christian</td>
+                </tr>
+                <tr>
+                    <th>जात:</th>
+                    <td>General</td>
+                </tr>
+                <tr>
+                    <th>उपजात:</th>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>मातृभाषा:</th>
+                    <td>English</td>
+                </tr>
+                <tr>
+                    <th>जन्म दिनांक:</th>
+                    <td>2005-05-15 (Fifteenth day of May, 2005)</td>
+                </tr>
+                <tr>
+                    <th>जन्मठिकाण:</th>
+                    <td>न्यू यॉर्क</td>
+                </tr>
+                <tr>
+                    <th>प्रवेशाचा दिनांक:</th>
+                    <td>2015-06-01</td>
+                </tr>
+                <tr>
+                    <th>शाळा सोडल्याचा दिनांक:</th>
+                    <td>2023-05-30</td>
+                </tr>
+                <tr>
+                    <th>शेवटचा गाठलेला वर्ग:</th>
+                    <td>12th Grade</td>
+                </tr>
+                <tr>
+                    <th>शिक्षण माध्यम:</th>
+                    <td>English</td>
+                </tr>
+                <tr>
+                    <th>परिणाम:</th>
+                    <td>Pass</td>
+                </tr>
+                <tr>
+                    <th>वर्तन:</th>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>शाळा सोडण्याचे कारण:</th>
+                    <td>Completed Course</td>
+                </tr>
+            </table>
+            
+            <div class="section-divider"></div>
+            
+            <table class="official-table">
+                <tr>
+                    <th>शाळेचा तपशील:</th>
+                    <td>सिटी हाय स्कूल</td>
+                </tr>
+                <tr>
+                    <th>शाळेचा पत्ता:</th>
+                    <td>City High School, New York, USA</td>
+                </tr>
+                <tr>
+                    <th>यू-डिसे क्रमांक:</th>
+                    <td>DISE001</td>
+                </tr>
+            </table>
+            
+            <div class="signature-section">
+                <div class="signature-block">
+                    <div class="signature-line">मुख्याध्यापक</div>
+                </div>
+                <div class="signature-block">
+                    <div class="stamp-area">अधिकृत मुद्रा</div>
+                </div>
+            </div>
+            
+            <div class="footer-info">
+                क्रमांक: LC-2026-18DBAE | सामान्य नोंदणी क्रमांक: GR001 | Issue Date: 29/01/2026
+            </div>
+        </body>
+        </html>

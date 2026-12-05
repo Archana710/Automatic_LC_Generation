@@ -1,0 +1,130 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>शाळा सोडण्याचा दाखला</title>
+            <style>
+                body { 
+                    font-family: Arial, sans-serif; 
+                    margin: 40px; 
+                    font-size: 14px;
+                }
+                .header { 
+                    text-align: center; 
+                    margin-bottom: 30px; 
+                }
+                .title { 
+                    font-size: 20px; 
+                    font-weight: bold; 
+                    text-decoration: underline; 
+                    margin-bottom: 30px; 
+                }
+                .content { 
+                    line-height: 1.6; 
+                }
+                .signature { 
+                    margin-top: 50px; 
+                    text-align: right; 
+                }
+                .footer { 
+                    margin-top: 30px; 
+                    text-align: center; 
+                }
+                .field-label {
+                    font-weight: bold;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <div class="header">
+                <div class="title">शाळा सोडण्याचा दाखला</div>
+            </div>
+            
+            <div class="content">
+                <p>हे प्रमाणित करण्यासाठी आहे की <span class="field-label">John Doe</span>, चा मुलगा/मुलगी <span class="field-label">Robert Doe</span>, या शाळेचा खरा विद्यार्थी होता <span class="field-label">2015-06-01</span> त्याने या वर्गात अभ्यास केला <span class="field-label">12th Grade</span> आणि च्या कारणाने शाळा सोडली "<span class="field-label">Completed Course</span>".</p>
+                
+                <p>पत्ता: <span class="field-label">123 Main St</span></p>
+                
+                <p>जात: <span class="field-label">General</span></p>
+                
+                <p>शाळेत राहताना, त्याचे वर्तन होते <span class="field-label">satisfactory</span>.</p>
+            </div>
+            
+            <div class="signature">
+                <p>दिनांक: 22/12/2025</p>
+                <p>मुख्याध्यापक<br>[शाळेचे नाव]</p>
+            </div>
+            
+            <div class="footer">
+                <p>सनद क्रमांक: LC-2025-9BDF54</p>
+            </div>
+        </body>
+        </html>

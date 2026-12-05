@@ -1,0 +1,4 @@
+student_id,name,father_name,mother_name,address,caste,dob,admission_date,leaving_date,reason_for_leaving,last_class,last_school
+STU001,John Doe,Robert Doe,Mary Doe,123 Main St,General,15-05-2005,01-06-2015,30-05-2023,Completed Course,12th Grade,City High School
+STU002,Jane Smith,Michael Smith,Lisa Smith,456 Oak Ave,OBC,20-02-2006,15-08-2016,30-05-2023,Family Relocation,11th Grade,City High School
+STU003,ram Sharma,Wiru gupta,snehal,234 Ramnagar,OBC,20-02-2005,15-08-2016,30-05-2023,Family Relocation,11th Grade,City High School

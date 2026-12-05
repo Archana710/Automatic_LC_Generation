@@ -1,0 +1,261 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>LEAVING CERTIFICATE</title>
+            <style>
+                body {
+                    font-family: "Times New Roman", Times, serif;
+                    margin: 0;
+                    padding: 30px;
+                    background-color: #f0f8e8; /* Light green background */
+                    position: relative;
+                    min-height: 297mm; /* A4 height */
+                    border: 3px solid #d00000; /* Red border */
+                }
+                
+                /* Red border */
+                body::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    border: 3px solid #d00000;
+                    pointer-events: none;
+                    z-index: -1;
+                }
+                
+                .header-container {
+                    text-align: center;
+                    margin-bottom: 20px;
+                    padding: 15px;
+                    border-bottom: 2px solid #d00000;
+                }
+                
+                .board-name {
+                    font-size: 18px;
+                    font-weight: bold;
+                    margin-bottom: 5px;
+                    color: #2c3e50;
+                }
+                
+                .certificate-title {
+                    font-size: 24px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin: 10px 0;
+                    color: #2c3e50;
+                }
+                
+                .certificate-subheading {
+                    font-size: 16px;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                    color: #2c3e50;
+                }
+                
+                .serial-register {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 20px;
+                    font-size: 14px;
+                }
+                
+                .content {
+                    margin: 20px 0;
+                    line-height: 1.8;
+                    font-size: 14px;
+                }
+                
+                .student-info-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 15px 0;
+                    font-size: 14px;
+                }
+                
+                .student-info-table td {
+                    padding: 8px;
+                    border: 1px solid #ccc;
+                    vertical-align: top;
+                }
+                
+                .label-cell {
+                    font-weight: bold;
+                    background-color: #f8f8f8;
+                    width: 30%;
+                }
+                
+                .value-cell {
+                    width: 70%;
+                }
+                
+                .signature-section {
+                    margin-top: 40px;
+                    display: flex;
+                    justify-content: space-between;
+                }
+                
+                .signature-block {
+                    text-align: center;
+                    width: 30%;
+                }
+                
+                .signature-line {
+                    border-top: 1px solid #000;
+                    padding-top: 5px;
+                    margin-top: 60px;
+                }
+                
+                .stamp-placeholder {
+                    position: absolute;
+                    bottom: 100px;
+                    right: 50px;
+                    width: 80px;
+                    height: 80px;
+                    border: 2px dashed #aaa;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 12px;
+                    color: #666;
+                    transform: rotate(-15deg);
+                }
+                
+                .handwritten {
+                    font-family: "Courier New", Courier, monospace;
+                    font-style: italic;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                    font-size: 12px;
+                    color: #666;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <!-- Red border is handled by CSS -->
+            
+            <div class="header-container">
+                <div class="certificate-subheading">GOVERNMENT OF MAHARASHTRA</div>
+                <div class="board-name">MAHARASHTRA STATE BOARD OF SECONDARY AND HIGHER SECONDARY EDUCATION</div>
+                <div class="certificate-title">LEAVING CERTIFICATE</div>
+            </div>
+            
+            <div class="serial-register">
+                <div><strong>SERIAL NO:</strong> 78A33E</div>
+                <div><strong>GENERAL REGISTER NO:</strong> GR002</div>
+                <div><strong>ISSUE DATE:</strong> 13/01/2026</div>
+            </div>
+            
+            <div class="content">
+                <p>This is to certify that <strong class="handwritten">Jane Smith</strong>, son/daughter of <strong class="handwritten">Michael Smith</strong> and <strong class="handwritten">Lisa Smith</strong>, NATIONALITY: <strong>American</strong>, RELIGION: <strong>Christian</strong>, CASTE: <strong>OBC</strong>, SUB-CASTE: <strong></strong>, MOTHER TONGUE: <strong>English</strong>, DATE OF BIRTH: <strong>2006-02-20</strong> (Twenty day of February, 2006), PLACE OF BIRTH: <strong>Boston</strong>, was admitted to this school on <strong>2016-08-15</strong> and and left the school on <strong>2023-05-30</strong> due to <strong class="handwritten">Family Relocation</strong>.</p>
+                    
+                    <p>He/She studied in <strong>11th Grade</strong> with <strong>English</strong> as medium of instruction and obtained <strong>Pass</strong>. During his/her stay in the school, his/her conduct was <strong>satisfactory</strong>.</p>
+            </div>
+            
+            <table class="student-info-table">
+                <tr>
+                    <td class="label-cell">SCHOOL DETAILS:</td>
+                    <td class="value-cell">City High School</td>
+                </tr>
+                <tr>
+                    <td class="label-cell">SCHOOL ADDRESS:</td>
+                    <td class="value-cell">City High School, Boston, USA</td>
+                </tr>
+                <tr>
+                    <td class="label-cell">U-DISE NO:</td>
+                    <td class="value-cell">DISE002</td>
+                </tr>
+            </table>
+            
+            <div class="signature-section">
+                <div class="signature-block">
+                    <div>SIGNATURE</div>
+                    <div class="signature-line">PRINCIPAL</div>
+                </div>
+                <div class="signature-block">
+                    <div>OFFICIAL STAMP</div>
+                    <div style="margin-top: 60px;">&nbsp;</div>
+                </div>
+            </div>
+            
+            <div class="stamp-placeholder">OFFICIAL STAMP</div>
+            
+            <div class="footer">
+                <p><strong>SERIAL NO:</strong> LC-2026-78A33E | GENERAL REGISTER NO: GR002</p>
+            </div>
+        </body>
+        </html>

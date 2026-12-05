@@ -1,0 +1,130 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>प्रमाण पत्र छोड़ना</title>
+            <style>
+                body { 
+                    font-family: Arial, sans-serif; 
+                    margin: 40px; 
+                    font-size: 14px;
+                }
+                .header { 
+                    text-align: center; 
+                    margin-bottom: 30px; 
+                }
+                .title { 
+                    font-size: 20px; 
+                    font-weight: bold; 
+                    text-decoration: underline; 
+                    margin-bottom: 30px; 
+                }
+                .content { 
+                    line-height: 1.6; 
+                }
+                .signature { 
+                    margin-top: 50px; 
+                    text-align: right; 
+                }
+                .footer { 
+                    margin-top: 30px; 
+                    text-align: center; 
+                }
+                .field-label {
+                    font-weight: bold;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <div class="header">
+                <div class="title">प्रमाण पत्र छोड़ना</div>
+            </div>
+            
+            <div class="content">
+                <p>यह प्रमाणित करने के लिए है कि <span class="field-label">Jane Smith</span>, के पुत्र/पुत्री <span class="field-label">Michael Smith</span>, इस स्कूल के सत्यापित छात्र थे <span class="field-label">2016-08-15</span> उन्होंने कक्षा में अध्ययन किया <span class="field-label">11th Grade</span> और के कारण स्कूल छोड़ दिया "<span class="field-label">Family Relocation</span>".</p>
+                
+                <p>पता: <span class="field-label">456 Oak Ave</span></p>
+                
+                <p>जाति: <span class="field-label">OBC</span></p>
+                
+                <p>स्कूल में उनके रहने के दौरान, उनका व्यवहार था <span class="field-label">satisfactory</span>.</p>
+            </div>
+            
+            <div class="signature">
+                <p>दिनांक: 12/01/2026</p>
+                <p>प्रधानाचार्य<br>[विद्यालय का नाम]</p>
+            </div>
+            
+            <div class="footer">
+                <p>प्रमाण पत्र संख्या: LC-2026-31DA84</p>
+            </div>
+        </body>
+        </html>

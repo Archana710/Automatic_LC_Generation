@@ -1,0 +1,261 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <title>शाळा सोडण्याचा दाखला</title>
+            <style>
+                body {
+                    font-family: "Times New Roman", Times, serif;
+                    margin: 0;
+                    padding: 30px;
+                    background-color: #f0f8e8; /* Light green background */
+                    position: relative;
+                    min-height: 297mm; /* A4 height */
+                    border: 3px solid #d00000; /* Red border */
+                }
+                
+                /* Red border */
+                body::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    border: 3px solid #d00000;
+                    pointer-events: none;
+                    z-index: -1;
+                }
+                
+                .header-container {
+                    text-align: center;
+                    margin-bottom: 20px;
+                    padding: 15px;
+                    border-bottom: 2px solid #d00000;
+                }
+                
+                .board-name {
+                    font-size: 18px;
+                    font-weight: bold;
+                    margin-bottom: 5px;
+                    color: #2c3e50;
+                }
+                
+                .certificate-title {
+                    font-size: 24px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin: 10px 0;
+                    color: #2c3e50;
+                }
+                
+                .certificate-subheading {
+                    font-size: 16px;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                    color: #2c3e50;
+                }
+                
+                .serial-register {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 20px;
+                    font-size: 14px;
+                }
+                
+                .content {
+                    margin: 20px 0;
+                    line-height: 1.8;
+                    font-size: 14px;
+                }
+                
+                .student-info-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 15px 0;
+                    font-size: 14px;
+                }
+                
+                .student-info-table td {
+                    padding: 8px;
+                    border: 1px solid #ccc;
+                    vertical-align: top;
+                }
+                
+                .label-cell {
+                    font-weight: bold;
+                    background-color: #f8f8f8;
+                    width: 30%;
+                }
+                
+                .value-cell {
+                    width: 70%;
+                }
+                
+                .signature-section {
+                    margin-top: 40px;
+                    display: flex;
+                    justify-content: space-between;
+                }
+                
+                .signature-block {
+                    text-align: center;
+                    width: 30%;
+                }
+                
+                .signature-line {
+                    border-top: 1px solid #000;
+                    padding-top: 5px;
+                    margin-top: 60px;
+                }
+                
+                .stamp-placeholder {
+                    position: absolute;
+                    bottom: 100px;
+                    right: 50px;
+                    width: 80px;
+                    height: 80px;
+                    border: 2px dashed #aaa;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 12px;
+                    color: #666;
+                    transform: rotate(-15deg);
+                }
+                
+                .handwritten {
+                    font-family: "Courier New", Courier, monospace;
+                    font-style: italic;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                    font-size: 12px;
+                    color: #666;
+                }
+            </style>
+        
+        <style>
+            @media print {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 1cm;
+                    color: #000;
+                    background: #fff;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                
+                .title {
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration: underline;
+                    margin-bottom: 20px;
+                }
+                
+                .content {
+                    line-height: 1.6;
+                }
+                
+                .signature {
+                    margin-top: 40px;
+                    text-align: right;
+                }
+                
+                .footer {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+                
+                .field-label {
+                    font-weight: bold;
+                }
+                
+                /* Prevent breaking inside elements */
+                h1, h2, h3, h4, h5, h6, p {
+                    page-break-inside: avoid;
+                }
+                
+                /* Add page breaks before headers */
+                h1, h2, h3 {
+                    page-break-after: avoid;
+                }
+            }
+            
+            /* Screen display styling */
+            @media screen {
+                body {
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.4;
+                    margin: 20px auto;
+                    max-width: 21cm; /* A4 width */
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+            }
+        </style>
+        </head>
+        <body>
+            <!-- Red border is handled by CSS -->
+            
+            <div class="header-container">
+                <div class="certificate-subheading">महाराष्ट्र शासन</div>
+                <div class="board-name">महाराष्ट्र राज्य माध्यमिक व उच्च माध्यमिक शिक्षा मंडळ</div>
+                <div class="certificate-title">शाळा सोडण्याचा दाखला</div>
+            </div>
+            
+            <div class="serial-register">
+                <div><strong>क्रमांक:</strong> 954CE9</div>
+                <div><strong>सामान्य नोंदणी क्रमांक:</strong> GR003</div>
+                <div><strong>देण्याचा दिनांक:</strong> 13/01/2026</div>
+            </div>
+            
+            <div class="content">
+                <p>हे प्रमाणित करतो की <strong class="handwritten">राम शर्मा</strong>, चा मुलगा/मुलगी <strong class="handwritten">विरू गुप्ता</strong> आणि <strong class="handwritten">स्नेहल</strong>, राष्ट्रीयता: <strong>Indian</strong>, धर्म: <strong>Hindu</strong>, जात: <strong>OBC</strong>, उपजात: <strong>Maharashtrian</strong>, मातृभाषा: <strong>Hindi</strong>, जन्म दिनांक: <strong>2005-02-20</strong> (Twenty day of February, 2005), जन्मठिकाण: <strong>मुंबई</strong>, या शाळेत प्रवेश घेतला <strong>2016-08-15</strong> आणि आणि शाळा सोडली <strong>2023-05-30</strong> या कारणाने <strong class="handwritten">Family Relocation</strong>.</p>
+                    
+                    <p>या वर्गात अभ्यास केला <strong>11th Grade</strong> यासह <strong>Hindi</strong> शिक्षण माध्यमातून आणि प्राप्त केले <strong>Pass</strong>. शाळेत राहताना, त्याचे/तिचे वर्तन होते <strong>समाधानकारक</strong>.</p>
+            </div>
+            
+            <table class="student-info-table">
+                <tr>
+                    <td class="label-cell">शाळेचा तपशील:</td>
+                    <td class="value-cell">सिटी हाय स्कूल</td>
+                </tr>
+                <tr>
+                    <td class="label-cell">शाळेचा पत्ता:</td>
+                    <td class="value-cell">City High School, Mumbai, India</td>
+                </tr>
+                <tr>
+                    <td class="label-cell">यू-डिसे क्रमांक:</td>
+                    <td class="value-cell">DISE003</td>
+                </tr>
+            </table>
+            
+            <div class="signature-section">
+                <div class="signature-block">
+                    <div>सही</div>
+                    <div class="signature-line">मुख्याध्यापक</div>
+                </div>
+                <div class="signature-block">
+                    <div>अधिकृत मुद्रा</div>
+                    <div style="margin-top: 60px;">&nbsp;</div>
+                </div>
+            </div>
+            
+            <div class="stamp-placeholder">अधिकृत मुद्रा</div>
+            
+            <div class="footer">
+                <p><strong>क्रमांक:</strong> LC-2026-954CE9 | सामान्य नोंदणी क्रमांक: GR003</p>
+            </div>
+        </body>
+        </html>
