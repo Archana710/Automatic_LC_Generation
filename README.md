@@ -1,145 +1,33 @@
-# Leaving Certificate Generator
+# Automatic Leaving Certificate Generation System
 
-A complete web application for generating and managing Leaving Certificates for educational institutions.
+## About the Project
+The Automatic Leaving Certificate Generation System is a web-based application developed to simplify and automate the process of generating Leaving Certificates (LC) for students.
 
 ## Features
+- Admin Login and Logout
+- Student Management
+- CSV File Upload
+- Automatic Leaving Certificate Generation
+- Student and Admin Modules
+- Certificate generation in PDF/HTML format
 
-### User Roles
-1. **Clerk / Teacher (Admin)**
-   - Login & logout
-   - Upload student data via Excel
-   - Validate Excel data
-   - Generate LC (single & bulk)
-   - Edit LC for correction
-   - View LC status
-   - Download & print final LC
-   - Access archived LCs
+## Technologies Used
+- HTML
+- CSS
+- PHP
+- MySQL
+- XAMPP
 
-2. **Student**
-   - Login & logout
-   - View assigned draft LC
-   - Approve LC OR request correction
-   - View LC status
-   - Download final LC (after approval)
+## Project Setup
+1. Install XAMPP on your computer.
+2. Copy the project folder into the `htdocs` directory.
+3. Start Apache and MySQL from the XAMPP Control Panel.
+4. Import the project's database into phpMyAdmin, if a database SQL file is provided.
+5. Configure the database connection in the PHP files if required.
+6. Open the project in your browser using `http://localhost/your-project-folder/`.
 
-### Key Modules
-- Authentication & Session Management
-- Excel Upload & Validation
-- LC Generation
-- Student Review & Approval
-- Approval Workflow
-- Correction & Re-approval Flow
-- LC Status Lifecycle Management
-- Multi-language Support (English, Hindi, Marathi)
+## Purpose
+This project aims to reduce manual work, save time, and improve the efficiency of the student Leaving Certificate generation process.
 
-## Technology Stack
-
-- **Frontend**: HTML5, CSS3, JavaScript (Vanilla JS)
-- **Backend**: PHP (Procedural)
-- **Database**: MySQL
-- **File Handling**: Native PHP (Excel parsing and PDF generation)
-
-## Installation
-
-1. Place the project files in your web server directory (e.g., `htdocs` for XAMPP)
-2. Create a MySQL database named `lc_generator`
-3. Execute the SQL schema from `config/schema.sql` to create tables
-4. Configure database connection in `config/database.php` if needed
-5. Access the application through your web browser
-
-## Default Users
-
-- **Clerk/Admin**: 
-  - Username: `admin`
-  - Password: `password`
-  
-- **Student**: 
-  - Username: `student1`
-  - Password: `password`
-
-## LC Status Lifecycle
-
-1. Draft
-2. Pending Student Approval
-3. Correction Required
-4. Revised Draft
-5. Approved
-6. Finalized & Archived
-
-## Multi-language Support
-
-The application supports generating LCs in three languages:
-- English
-- Hindi
-- Marathi
-
-Students can download their final LC in their preferred language.
-
-## Security Features
-
-- Role-based access control
-- Secure login with password hashing
-- Session management
-- Input validation and sanitization
-- Approved LCs are read-only
-- Every edit & approval is logged
-- Prevention of duplicate LC numbers
-- Secure file upload handling
-
-## File Structure
-
-```
-lc-generator/
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── script.js
-├── clerk/
-│   ├── dashboard.php
-│   ├── upload_excel.php
-│   ├── generate_lc.php
-│   ├── manage_lc.php
-│   ├── archived_lc.php
-│   ├── view_lc.php
-│   ├── finalize_lc.php
-├── config/
-│   ├── database.php
-│   └── schema.sql
-├── drafts/
-├── final/
-├── student/
-│   ├── dashboard.php
-│   ├── approve_lc.php
-│   ├── view_lc.php
-│   └── download_lc.php
-├── index.php
-├── login.php
-├── logout.php
-└── README.md
-```
-
-## Usage
-
-1. **Clerk Workflow**:
-   - Login as admin
-   - Upload student data via Excel
-   - Generate LC for students
-   - Manage LC status and approvals
-   - Finalize approved LCs
-
-2. **Student Workflow**:
-   - Login with assigned credentials
-   - Review assigned LC drafts
-   - Approve or request corrections
-   - Download final approved LC
-
-## Notes
-
-- This is a simplified version without external dependencies
-- For production use, consider adding:
-  - More robust Excel parsing (using PhpSpreadsheet)
-  - Professional PDF generation (using TCPDF or similar)
-  - Enhanced security measures
-  - Better error handling
-  - Input validation improvements
+## Developed By
+Archana Gaikwad and Project Team
